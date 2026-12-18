@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nirmal Raj — Product Leader | AI, Data & Commerce SaaS</title>
+  <meta name="description" content="Nirmal Raj is a product leader with 15+ years across B2B and B2C SaaS, specializing in AI, data platforms, commerce, and personalization." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nirmal Raj — Product Leader" />
+  <meta property="og:description" content="Product leader in AI, data platforms, commerce, and personalization. Portfolio-level strategy, cross-functional leadership, and measurable business outcomes." />
+  <meta property="og:image" content="https://nirmalrajn83.github.io/assets/Photo_formal.jpg" />
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&f[]=zodiak@400,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.45rem);
+      --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
+      --text-2xl: clamp(2.2rem, 1.4rem + 3vw, 4.2rem);
+
+      --space-4: 1rem;
+      --space-6: 1.5rem;
+      --space-8: 2rem;
+      --space-10: 2.5rem;
+      --space-12: 3rem;
+      --space-16: 4rem;
+
+      --color-bg: #f5f7fb;
+      --color-surface: #ffffff;
+      --color-surface-2: #f0f4ff;
+      --color-border: #d0d7e2;
+      --color-text: #101828;
+      --color-text-muted: #667085;
+      --color-primary: #1d4ed8;
+      --color-primary-hover: #1e40af;
+
+      --radius-lg: 0.9rem;
+      --radius-xl: 1.2rem;
+      --radius-full: 9999px;
+
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.08);
+
+      --font-body: 'General Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display: 'Zodiak', Georgia, serif;
+      --content: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      line-height: 1.6;
+      color: var(--color-text);
+      background: var(--color-bg);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: var(--color-primary); text-decoration: none; }
+    a:hover { color: var(--color-primary-hover); }
+
+    .container {
+      width: min(calc(100% - 2rem), var(--content));
+      margin: 0 auto;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(245, 247, 251, 0.9);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 72px;
+      gap: 1rem;
+      position: relative;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      text-decoration: none;
+      color: inherit;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .brand-mark {
+      width: 2.2rem;
+      height: 2.2rem;
+      border-radius: 0.7rem;
+      background: var(--color-primary);
+      color: #eef2ff;
+      display: grid;
+      place-items: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-mark svg { width: 1.2rem; height: 1.2rem; }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-size: var(--text-sm);
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav a { color: var(--color-text-muted); }
+    .nav a:hover { color: var(--color-text); }
+
+    .nav-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0.5rem 0.9rem;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-full);
+      background: var(--color-surface);
+      color: var(--color-text);
+      font: inherit;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .hero {
+      padding: 4.5rem 0 3.5rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr);
+      gap: 2.5rem;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      margin-bottom: var(--space-6);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--color-primary);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: var(--text-xl);
+      letter-spacing: -0.03em;
+      line-height: 1.03;
+    }
+
+    .hero-intro {
+      margin-top: var(--space-6);
+      width: 100%;
+      max-width: none;
+      color: var(--color-text-muted);
+      font-size: 1.05rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-top: var(--space-8);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      min-height: 46px;
+      padding: 0.85rem 1.1rem;
+      border-radius: var(--radius-full);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--color-primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--color-primary-hover);
+      transform: translateY(-1px);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: var(--color-surface);
+      color: var(--color-text);
+      border-color: rgba(148, 163, 184, 0.4);
+    }
+
+    .btn-secondary:hover { background: var(--color-surface-2); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--color-text);
+      border-color: rgba(148, 163, 184, 0.6);
+    }
+
+    .btn-outline:hover { background: #eef2ff; }
+
+    .section {
+      padding: 3.5rem 0;
+      border-top: 1px solid rgba(148, 163, 184, 0.3);
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 2rem;
+      margin-bottom: var(--space-10);
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: var(--text-xl);
+      letter-spacing: -0.02em;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--color-text-muted);
+      max-width: 64ch;
+    }
+
+    .hero-card {
+      margin-top: var(--space-10);
+      padding: var(--space-8);
+      border-radius: var(--radius-xl);
+      background: linear-gradient(180deg, var(--color-surface), var(--color-surface-2));
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .meta {
+      font-size: var(--text-xs);
+      color: #667085;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(4,minmax(0,1fr));
+      gap: 1rem;
+      margin-top: var(--space-6);
+    }
+
+    .stat {
+      padding: var(--space-4);
+      border-radius: var(--radius-lg);
+      background: #e0ebff;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+    }
+
+    .stat strong {
+      display: block;
+      font-size: var(--text-xl);
+      font-family: var(--font-display);
+      margin-bottom: 0.25rem;
+    }
+
+    .stat span {
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+
+    .blue-pane {
+      margin-top: var(--space-6);
+      padding: var(--space-6);
+      border-radius: var(--radius-xl);
+      background: #e0edff;
+      border: 1px solid rgba(37, 99, 235, 0.35);
+      box-shadow: var(--shadow-sm);
+      color: #1f2937;
+    }
+
+    .blue-pane p { margin: 0; color: #1f2937; }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: var(--space-6);
+    }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: minmax(0,1fr) minmax(0,1.2fr);
+      align-items: start;
+      gap: var(--space-6);
+    }
+
+    .panel {
+      padding: var(--space-6);
+      border-radius: var(--radius-xl);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel h3 {
+      margin-top: 0;
+      margin-bottom: var(--space-4);
+      font-size: var(--text-lg);
+    }
+
+    .list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .list li { color: var(--color-text-muted); }
+    .list strong { color: var(--color-text); }
+
+    .timeline {
+      display: grid;
+      gap: var(--space-4);
+    }
+
+    .timeline-item {
+      padding: var(--space-6);
+      border-radius: var(--radius-lg);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .timeline-item p {
+      margin: 0;
+      color: var(--color-text-muted);
+    }
+
+    .timeline-item p strong { color: var(--color-text); }
+
+    .quote-card {
+      padding: var(--space-8);
+      border-radius: var(--radius-xl);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .quote-card blockquote {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: var(--text-xl);
+      max-width: 18ch;
+    }
+
+    .quote-card p {
+      margin-top: var(--space-4);
+      color: var(--color-text-muted);
+    }
+
+    .career-timeline {
+      display: grid;
+      gap: var(--space-4);
+    }
+
+    .career-item {
+      padding: var(--space-6);
+      border-radius: var(--radius-lg);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .career-meta {
+      font-size: var(--text-xs);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #4b5563;
+    }
+
+    .career-title {
+      font-size: var(--text-lg);
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .career-location {
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+    }
+
+    .footer {
+      padding: var(--space-12) 0 var(--space-16);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-6);
+      flex-wrap: wrap;
+      border-top: 1px solid rgba(148, 163, 184, 0.3);
+      padding-top: var(--space-8);
+    }
+
+    .muted { color: var(--color-text-muted); }
+
+    .image-box img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tool-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .tool-chip {
+      padding: 0.9rem 1rem;
+      border-radius: 16px;
+      border: 1px solid rgba(37, 99, 235, 0.18);
+      background: #f5f9ff;
+    }
+
+    .tool-chip strong {
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .tool-chip span {
+      display: block;
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+
+    @media (max-width: 920px) {
+      .section-heading,
+      .about-grid,
+      .work-grid,
+      .tool-list {
+        grid-template-columns: 1fr;
+      }
+      .stat-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .nav-toggle { display: inline-flex; }
+      .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.25rem;
+        padding: 0.75rem;
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        background: var(--color-surface);
+        box-shadow: var(--shadow-md);
+      }
+      .nav.is-open { display: flex; }
+      .nav a { padding: 0.55rem 0.65rem; }
+    }
+
+    @media (max-width: 640px) {
+      .hero-card,
+      .panel,
+      .timeline-item,
+      .quote-card,
+      .blue-pane,
+      .career-item {
+        padding: var(--space-6);
+      }
+      .stat-grid { grid-template-columns: 1fr; }
+      .hero-actions,
+      .footer-inner {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 18V6l14 12V6" />
+          </svg>
+        </span>
+        <span>Nirmal</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#how-i-lead">How I lead</a>
+        <a href="#themes">Themes</a>
+        <a href="#initiatives">Case studies</a>
+        <a href="#how-i-work">How I work</a>
+        <a href="#experience">Experience</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+        <a href="agentic-2.html">Agentic portfolio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Product Leader • AI, Data & Commerce SaaS</div>
+          <h1>I lead product teams that turn AI, data, and commerce capabilities into revenue, adoption, and durable product advantage.</h1>
+          <div class="blue-pane hero-intro">
+            <p>
+              Senior product leader with 15+ years across B2B and B2C SaaS. I’ve led portfolio-level product strategy,
+              cross-functional teams, and agentic AI launches that delivered measurable business outcomes across commerce,
+              personalization, and platform products.
+            </p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#initiatives">View flagship case studies</a>
+            <a class="btn btn-secondary" href="agentic-2.html">See agentic AI portfolio</a>
+            <a class="btn btn-secondary" href="#how-i-lead">How I lead</a>
+            <a class="btn btn-secondary" href="#how-i-work">How I stay current</a>
+            <a class="btn btn-outline" href="#contact">Start a conversation</a>
+          </div>
+
+          <aside class="hero-card" aria-label="Selected highlights">
+            <div class="meta">Selected highlights</div>
+            <p class="muted" style="margin:0;">
+              Product leadership experience leading cross-functional teams to ship customer-centric products,
+              grow adoption, and deliver measurable business outcomes.
+            </p>
+            <div class="stat-grid">
+              <div class="stat">
+                <strong>~$30M</strong>
+                <span>Product portfolio guided across product, design, engineering, data, and GTM.</span>
+              </div>
+              <div class="stat">
+                <strong>$9M ARR</strong>
+                <span>Agentic AI product-line ARR, including conversational commerce, search, voice, and automation.</span>
+              </div>
+              <div class="stat">
+                <strong>$4M ARR uplift</strong>
+                <span>Self-service developer platform that lifted activation by 30%.</span>
+              </div>
+              <div class="stat">
+                <strong>4 squads</strong>
+                <span>Roadmap delivery with ~95% on-time execution and adoption focus.</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <h2>About</h2>
+          <div class="blue-pane" style="margin-top:0;">
+            <p>
+              I work at the intersection of product strategy, AI-enabled execution, and business growth. I’m most effective in
+              complex environments where product teams need clearer priorities, stronger operating models, and measurable customer
+              and revenue outcomes.
+            </p>
+          </div>
+        </div>
+        <div class="about-grid">
+          <article class="panel">
+            <h3>How I show up</h3>
+            <p>
+              I operate as a partner to founders and functional leaders: clarifying the problem space, making trade-offs explicit,
+              and turning strategy into a product operating model teams can actually follow.
+            </p>
+          </article>
+          <article class="panel">
+            <h3>What I focus on</h3>
+            <ul class="list">
+              <li><strong>Customer problems:</strong> translating qualitative insight and usage data into clear product bets.</li>
+              <li><strong>Strategy &amp; market fit:</strong> discovery, prioritization, and product–market fit iteration across B2B and B2C SaaS.</li>
+              <li><strong>Execution:</strong> roadmap governance, delivery cadence, and cross-functional alignment.</li>
+              <li><strong>Growth:</strong> improving activation, adoption, retention, and expansion with customer-centric experiences.</li>
+            </ul>
+          </article>
+          <article class="panel image-box" aria-label="Portrait">
+            <img src="assets/Photo_formal.jpg" alt="Nirmal Raj portrait" />
+          </article>
+        </div>
+        <div class="hero-actions" style="margin-top: var(--space-6);">
+          <a class="btn btn-secondary" href="#experience">View experience</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/nirmalraj-saas-product-leader" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn btn-outline" href="mailto:nirmalrajn83@gmail.com">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-i-lead">
+      <div class="container">
+        <div class="section-heading">
+          <h2>How I lead</h2>
+          <div class="blue-pane" style="margin-top:0;">
+            <p>
+              I lead by giving teams strategic context, aligning them to business outcomes, and coaching them toward the right product bets.
+            </p>
+          </div>
+        </div>
+        <div class="about-grid">
+          <article class="panel">
+            <h3>Give strategic context</h3>
+            <p>
+              Make the why clear so teams understand the market, the customer problem, the trade-offs, and the decision behind the roadmap.
+            </p>
+          </article>
+          <article class="panel">
+            <h3>Build an accountability-driven culture</h3>
+            <p>
+              Create clear ownership, visible commitments, and a culture where teams know what they own and how success is measured.
+            </p>
+          </article>
+          <article class="panel">
+            <h3>Use business objectives and OKRs</h3>
+            <p>
+              Translate company goals into measurable product objectives so the roadmap stays anchored to business outcomes, not feature volume.
+            </p>
+          </article>
+          <article class="panel" style="grid-column: 1 / -1;">
+            <h3>Coach teams toward the right fit</h3>
+            <p>
+              Act as a coach who helps the team find the right product, problem, and execution fit — then keeps them honest about what to keep, change, or stop.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="themes">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Flagship product leadership themes</h2>
+          <div class="blue-pane">
+            <p>
+              A few themes that define my work: customer-centric product strategy, AI product innovation, UX and activation improvements,
+              portfolio-level ownership, and building product operating models that scale. Below are the arcs I’m most proud of:
+              launching an Agentic AI product line, scaling a ~$30M portfolio, reducing time-to-value for SMB customers, and turning around a 3.0★ app.
+            </p>
+          </div>
+        </div>
+        <div class="work-grid">
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="meta">Agentic AI product line</div>
+              <h3>Launched an Agentic AI product line, unlocking $25M in whitespace and $9M ARR.</h3>
+              <p>
+                <strong>Challenge:</strong> Growing competition from customer-built solutions and AI startups threatened core-product growth and retention.<br>
+                <strong>Action:</strong> Secured executive alignment to launch an Agentic AI product line spanning e-commerce search, voice commerce, and campaign automation.<br>
+                <strong>Outcome:</strong> Identified approximately $25M in whitespace opportunity and generated approximately $9M in ARR within 18 months.
+              </p>
+              <p style="margin-top: var(--space-4);"><a href="agentic-2.html"><strong>See the full agentic AI portfolio</strong></a></p>
+            </article>
+            <article class="timeline-item">
+              <div class="meta">Portfolio leadership</div>
+              <h3>Scaling a ~$30M SaaS product portfolio</h3>
+              <p>
+                <strong>Challenge:</strong> Align multiple squads and GTM functions around a coherent growth strategy.<br>
+                <strong>Approach:</strong> Established outcome-based roadmaps, clearer decision frameworks, and shared metrics across product, design, engineering, data, and GTM.<br>
+                <strong>Outcome:</strong> Guided a ~$30M portfolio while sustaining customer-centric outcomes and consistent revenue growth.
+              </p>
+            </article>
+            <article class="timeline-item">
+              <div class="meta">SMB traction &amp; integrations</div>
+              <h3>Cutting SMB onboarding time by ~90% through build-vs-buy integrations</h3>
+              <p>
+                <strong>Challenge:</strong> Reduce time-to-value for SMB customers by deciding whether to build or buy integrations with adjacent SaaS apps, while proving traction in a crowded market.<br>
+                <strong>Approach:</strong> Led product discovery to map critical SMB workflows, evaluated build-vs-buy options for core integrations, and prioritized a sequence of partner and native connectors based on activation and usage metrics.<br>
+                <strong>Outcome:</strong> Shipped the right mix of integrations to shorten onboarding and configuration time by ~90%, improve early-stage adoption in the SMB segment, and create a clearer path to sustainable revenue.
+              </p>
+            </article>
+            <article class="timeline-item">
+              <div class="meta">UX &amp; satisfaction</div>
+              <h3>Lifting a consumer app from 3.0★ to 4.5★</h3>
+              <p>
+                <strong>Challenge:</strong> Low App Store ratings and unclear value communication in a consumer app.<br>
+                <strong>Approach:</strong> Redesigned key journeys, clarified value props, and built better feedback loops with customers and support teams.<br>
+                <strong>Outcome:</strong> Improved UX and satisfaction, lifting ratings from 3.0★ to 4.5★.
+              </p>
+            </article>
+          </div>
+          <aside class="quote-card">
+            <blockquote>
+              Good product leadership is making it obvious what matters, what ships next, and how it creates value for customers and the business.
+            </blockquote>
+            <p>
+              I enjoy roles where product leaders are expected to own both the vision and the operating model:
+              how teams discover, decide, and deliver together.
+            </p>
+            <figure style="margin: var(--space-6) 0 0;">
+              <a href="assets/product-leadership-model.png" target="_blank" rel="noopener" aria-label="Open larger version of the product leadership model">
+                <img src="assets/product-leadership-model.png"
+                     alt="Product leadership and empowered teams model"
+                     width="1000" height="747" loading="lazy"
+                     style="display:block; width:100%; height:auto; background:#fff; border-radius: var(--radius-lg); border: 1px solid var(--color-border); box-shadow: var(--shadow-sm);" />
+              </a>
+              <figcaption style="margin-top: 0.6rem; color: var(--color-text-muted); font-size: var(--text-xs);">How I think about product leadership and empowered teams. Click to enlarge.</figcaption>
+            </figure>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-i-work">
+      <div class="container">
+        <div class="section-heading">
+          <h2>How I stay close to the tools</h2>
+          <div class="blue-pane" style="margin-top:0;">
+            <p>
+              I stay hands-on with emerging technology so I can see where productivity improves, where workflows break, and where new product opportunities emerge.
+            </p>
+          </div>
+        </div>
+        <div class="panel">
+          <p style="margin-top:0;">
+            I like working directly with agent harnesses, context layers, and knowledge systems such as Notion and Obsidian,
+            and I set up Hermes and Claude agents and workflows to explore how modern tooling can improve productivity, accelerate experimentation,
+            and surface productization opportunities.
+          </p>
+          <div class="tool-list">
+            <div class="tool-chip">
+              <strong>Agent harnesses</strong>
+              <span>Useful for evaluating reliability, routing, guardrails, and repeatability before scaling.</span>
+            </div>
+            <div class="tool-chip">
+              <strong>Context layers</strong>
+              <span>Helpful for organizing memory, instructions, and reusable workflow logic across products.</span>
+            </div>
+            <div class="tool-chip">
+              <strong>Notion &amp; Obsidian</strong>
+              <span>Used as personal knowledge systems for structured thinking, synthesis, and idea capture.</span>
+            </div>
+            <div class="tool-chip">
+              <strong>Hermes and Claude agents</strong>
+              <span>Used to test real workflows, automate repetitive steps, and explore practical AI-native productivity gains.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="initiatives">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Selected case studies</h2>
+          <div class="blue-pane">
+            <p>
+              These examples show how I connect customer problems, product decisions, and business outcomes across AI, cloud, payments, and data products.
+            </p>
+          </div>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="meta">AI &amp; data</div>
+            <h3>LLM gateway and agentic workflows</h3>
+            <p>
+              <strong>Challenge:</strong> Customers needed a safe, consistent way to apply LLMs to sensitive data workflows.<br>
+              <strong>Approach:</strong> Designed LLM gateway-based agents and AI workflows on an enterprise cloud data platform, aligning architecture, safety guardrails, and GTM.<br>
+              <strong>Outcome:</strong> Underpinned the agentic line’s ~$9M in new ARR and positioned the product as a core AI decisioning layer.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <div class="meta">Payments &amp; rollout</div>
+            <h3>APAC payments adoption and PCI-DSS stack</h3>
+            <p>
+              <strong>Challenge:</strong> Enable APAC rollout with complex payments integrations and stringent compliance requirements.<br>
+              <strong>Approach:</strong> Drove partner integrations across credit cards, AMOPs, and MCP/DCC while owning the PCI-DSS acceptance stack end-to-end.<br>
+              <strong>Outcome:</strong> Enabled platform rollout and reached ~20% adoption with a GTV of $1.5 Billion within six months.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <div class="meta">Ecosystem &amp; SMB</div>
+            <h3>Partner integrations and marketplace-ready apps</h3>
+            <p>
+              <strong>Challenge:</strong> Expand SMB adoption and ecosystem value for AI and automation products.<br>
+              <strong>Approach:</strong> Launched partner integrations and marketplace-ready intelligent automation apps across verticals.<br>
+              <strong>Outcome:</strong> Increased SMB adoption by ~5% (~$500K ARR) and broadened the ecosystem of AI and automation use cases.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <div class="meta">Product operating model</div>
+            <h3>Churn, velocity, and GTM alignment</h3>
+            <p>
+              <strong>Challenge:</strong> Fragmented prioritization and misaligned GTM plays across squads.<br>
+              <strong>Approach:</strong> Implemented data-driven prioritization, outcome-based roadmaps, and standardized GTM plays.<br>
+              <strong>Outcome:</strong> Reduced churn by ~10% and improved release velocity by ~20% across product squads.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <div class="meta">Onboarding &amp; NPS</div>
+            <h3>Self-serve, AI-first onboarding flows</h3>
+            <p>
+              <strong>Challenge:</strong> Long time-to-first-value and inconsistent activation for key products.<br>
+              <strong>Approach:</strong> Delivered self-serve, AI-first onboarding and configuration flows tailored to different user segments.<br>
+              <strong>Outcome:</strong> Improved activation rate by ~12%, accelerated time-to-first-value (23x faster), and lifted NPS by 15+ points.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Experience</h2>
+          <p>
+            Roles that shaped how I think about product leadership, customer value, and operating models across B2B, B2C, and consulting.
+          </p>
+        </div>
+        <div class="career-timeline">
+          <article class="career-item">
+            <div class="career-meta">Director of Product • Feb 2022 – Present</div>
+            <h3 class="career-title">Rich Relevance / Algonomy Inc</h3>
+            <div class="career-location">Bengaluru</div>
+            <div class="career-location">Agentic AI product line (~$9M ARR); 4 squads delivering ~95% on time.</div>
+          </article>
+          <article class="career-item">
+            <div class="career-meta">Product Leader • Sep 2020 – Feb 2022</div>
+            <h3 class="career-title">Reltio Inc</h3>
+            <div class="career-location">Bengaluru</div>
+            <div class="career-location">Self-service developer platform: +30% activation, ~$4M ARR uplift.</div>
+          </article>
+          <article class="career-item">
+            <div class="career-meta">Product Management • Oct 2013 – Sep 2020</div>
+            <h3 class="career-title">Amadeus IT Group</h3>
+            <div class="career-location">Bengaluru</div>
+            <div class="career-location">Global B2B API and payments platforms; app rating 3.0★ → 4.5★.</div>
+          </article>
+          <article class="career-item">
+            <div class="career-meta">Business Consultant • Aug 2007 – Oct 2013</div>
+            <h3 class="career-title">IBS Software</h3>
+            <div class="career-location">India &amp; UK</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Education &amp; credentials</h2>
+          <p>
+            A mix of formal education, strategic management, product training, and compliance fluency that supports enterprise product leadership.
+          </p>
+        </div>
+        <div class="about-grid">
+          <article class="panel">
+            <h3>Education</h3>
+            <ul class="list">
+              <li>MBA/PGDM — College of Engineering, Trivandrum (2007)</li>
+              <li>B.Tech, Information Technology — Cochin University of Science &amp; Technology (2005)</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3>Certifications</h3>
+            <ul class="list">
+              <li>Professional Certificate in Strategic Management — Wharton, University of Pennsylvania</li>
+              <li>Executive Program, New Product Development — IIM Bangalore</li>
+              <li>AIPMM Certified Product Manager (CPM)</li>
+              <li>IBM Gen-AI Certified Product Manager</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3>Security &amp; compliance</h3>
+            <ul class="list">
+              <li>GDPR (EU), US-EU Data Privacy Framework</li>
+              <li>HIPAA, CCPA (US), LGPD (Brazil)</li>
+              <li>PCI-DSS (payments)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Contact</h2>
+          <div class="blue-pane">
+            <p>
+              I’m open to product leadership opportunities in AI and agentic products across data platforms, workflow automation,
+              search, personalization, commerce, and other applied AI use cases. If you’re building or scaling a SaaS product and
+              want to talk product strategy, portfolio leadership, or operating models, I’d be glad to connect.
+            </p>
+          </div>
+        </div>
+
+        <article class="panel">
+          <h3>Ways to reach me</h3>
+          <ul class="list">
+            <li><strong>Email:</strong> <a href="mailto:nirmalrajn83@gmail.com">nirmalrajn83@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/nirmalraj-saas-product-leader" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/nirmalraj-saas-product-leader</a></li>
+            <li><strong>Location:</strong> Bengaluru, India. Open to remote opportunities.</li>
+            <li><strong>What to include:</strong> A brief description of your product, where you are in the journey, and what you’d like to discuss.</li>
+            <li><strong>Topics I enjoy:</strong> Product strategy, AI-led value propositions, UX and activation, operating models, and multi-product portfolios.</li>
+          </ul>
+        </article>
+        <div class="hero-actions" style="margin-top: var(--space-6);">
+          <a class="btn btn-primary" href="mailto:nirmalrajn83@gmail.com">Email me</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/nirmalraj-saas-product-leader" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn btn-secondary" href="agentic-2.html">Agentic portfolio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="muted">© <span id="year"></span> Nirmal. Senior Director / VP of Product — AI, data &amp; commerce SaaS.</p>
+      <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+        <a href="#about">About</a>
+        <a href="#how-i-lead">How I lead</a>
+        <a href="#themes">Themes</a>
+        <a href="#initiatives">Case studies</a>
+        <a href="#how-i-work">How I work</a>
+        <a href="#experience">Experience</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const navToggle = document.querySelector('.nav-toggle');
+    const primaryNav = document.getElementById('primary-nav');
+    navToggle.addEventListener('click', () => {
+      const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!isOpen));
+      primaryNav.classList.toggle('is-open', !isOpen);
+    });
+    primaryNav.addEventListener('click', (event) => {
+      if (event.target.closest('a')) {
+        navToggle.setAttribute('aria-expanded', 'false');
+        primaryNav.classList.remove('is-open');
+      }
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        navToggle.setAttribute('aria-expanded', 'false');
+        primaryNav.classList.remove('is-open');
+      }
+    });
+  </script>
+</body>
+</html>
